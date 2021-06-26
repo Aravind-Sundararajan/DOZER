@@ -18,4 +18,4 @@ func _ready():
 
 func _on_restart_pressed():
 	#get_tree().change_scene("res://scenes/Arena/Arena.tscn")
-	emit_signal("goToRoom","arena")
+	emit_signal("goToRoom","titlecard")
